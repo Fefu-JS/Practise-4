@@ -3,10 +3,203 @@
 <head>
     <meta charset="UTF-8">
     <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
     <title>Practise 4</title>
 </head>
 <body class="d-flex flex-column gap-2">
-    
+    <header class="container-fluid px-3 px-lg-5">
+        <nav class="navbar navbar-expand-md bg-white border border-dark rounded px-2 py-2 mt-2 gap-2">
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapsibleNavbar"
+                >
+                    <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                <ul class="navbar-nav me-auto gap-2 text-primary align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link active bg-primary rounded text-white px-2 py-2" href="#">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Описание</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Таблицы</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Блог</a>
+                    </li>
+                </ul>
+            </div>
+            <form class="d-flex gap-2 flex-grow-1 flex-sm-grow-0">
+                <input class="form-control" type="text" placeholder="Найти">
+                <button class="btn btn-outline-primary bg-primary text-white" type="submit">Найти</button>
+            </form>
+        </nav>
+    </header>
+    <main class="container-fluid px-3 px-lg-5">
+        <div class="ratio ratio-21x9 d-lg-block d-sm-none d-md-none">
+            <div class="d-flex">
+                <div class="d-flex flex-column w-75 h-100">
+                    <div class="d-flex h-75">
+                        <div class="w-50 h-100">
+                        <img src="images/main-img1.png" class="d-block w-100 h-100 object-fit-cover" alt="sber">
+                        </div>
+                        <div class="w-50 h-100">
+                        <img src="images/main-img2.png" class="d-block w-100 h-100 object-fit-cover" alt="vtb">
+                        </div>
+                    </div>
+                    <div class="h-25">
+                        <img src="images/main-img5.png" class="d-block w-100 h-100 object-fit-cover" alt="nova">
+                    </div>
+                </div>
+                <div class="d-flex flex-column w-25 h-100">
+                    <div class="h-50">
+                        <img src="images/main-img3.png" class="d-block w-100 h-100 object-fit-cover" alt="surgut">
+                    </div>
+                    <div class="h-50">
+                        <img src="images/main-img4.png" class="d-block w-100 h-100 object-fit-cover" alt="gazprom">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="ratio ratio-16x9 d-sm-none d-md-block d-lg-none">
+            <div class="d-flex">
+                <div class="d-flex flex-column w-75 h-100">
+                    <div class="d-flex h-75">
+                        <div class="w-50 h-100"><img src="images/main-img1.png" class="d-block w-100 h-100 object-fit-cover" alt="sber"></div>
+                        <div class="w-50 h-100"><img src="images/main-img2.png" class="d-block w-100 h-100 object-fit-cover" alt="vtb"></div>
+                    </div>
+                    <div class="h-25"><img src="images/main-img5.png" class="d-block w-100 h-100 object-fit-cover" alt="nova"></div>
+                </div>
+                <div class="d-flex flex-column w-25 h-100">
+                    <div class="h-50"><img src="images/main-img3.png" class="d-block w-100 h-100 object-fit-cover" alt="surgut"></div>
+                    <div class="h-50"><img src="images/main-img4.png" class="d-block w-100 h-100 object-fit-cover" alt="gazprom"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="ratio ratio-4x3 d-sm-block d-lg-none d-md-none">
+            <div class="d-flex">
+                <div class="d-flex flex-column w-75 h-100">
+                    <div class="d-flex h-75">
+                        <div class="w-50 h-100"><img src="images/main-img1.png" class="d-block w-100 h-100 object-fit-cover" alt="sber"></div>
+                        <div class="w-50 h-100"><img src="images/main-img2.png" class="d-block w-100 h-100 object-fit-cover" alt="vtb"></div>
+                    </div>
+                    <div class="h-25"><img src="images/main-img5.png" class="d-block w-100 h-100 object-fit-cover" alt="nova"></div>
+                </div>
+                <div class="d-flex flex-column w-25 h-100">
+                    <div class="h-50"><img src="images/main-img3.png" class="d-block w-100 h-100 object-fit-cover" alt="surgut"></div>
+                    <div class="h-50"><img src="images/main-img4.png" class="d-block w-100 h-100 object-fit-cover" alt="gazprom"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row mt-2 gy-2">
+            <div class="col-12 col-lg-8 d-flex flex-column gap-2 pe-lg-4 border-sm-white">
+                <div class="row row-cols-2 row-cols-sm-3 row-cols-md-5 row-cols-lg-3 row-cols-xl-5 g-4 text-center">
+                    <div class="col d-flex flex-column align-items-center gap-2">
+                        <div class="w-75 ratio ratio-1x1">
+                            <img src="images/sber.png" class="object-fit-contain rounded-circle border bg-white p-2" alt="sber">
+                        </div>
+                        <h6 class="mb-0">Сбербанк</h6>
+                        <p>Банк <span class="text-warning">...</span></p>
+                    </div>
+
+                    <div class="col d-flex flex-column align-items-center gap-2">
+                        <div class="w-75 ratio ratio-1x1">
+                            <img src="images/vtb.png" class="object-fit-cover rounded-circle border" alt="vtb">
+                        </div>
+                        <h6 class="mb-0">ВТБ</h6>
+                        <p>Банк <span class="text-warning">...</span></p>
+                    </div>
+
+                    <div class="col d-flex flex-column align-items-center gap-2">
+                        <div class="w-75 ratio ratio-1x1">
+                            <img src="images/surgutneftegaz.png" class="object-fit-contain rounded-circle border bg-white p-2" alt="surgut">
+                        </div>
+                        <h6 class="mb-0">Сургутнефтегаз</h6>
+                        <p>Нефтегазовая ко <span class="text-warning">...</span></p>
+                    </div>
+
+                    <div class="col d-flex flex-column align-items-center gap-2">
+                        <div class="w-75 ratio ratio-1x1">
+                            <img src="images/gazprom.png" class="object-fit-contain rounded-circle border bg-white p-2" alt="gazprom">
+                        </div>
+                        <h6 class="mb-0">Газпром</h6>
+                        <p>Нефтегазовая ко <span class="text-warning">...</span></p>
+                    </div>
+
+                    <div class="col d-flex flex-column align-items-center gap-2">
+                        <div class="w-75 ratio ratio-1x1">
+                            <img src="images/atom.png" class="object-fit-contain rounded-circle border bg-white p-2" alt="atom">
+                        </div>
+                        <h6 class="mb-0">Атом</h6>
+                        <p>Атомная энер <span class="text-warning">...</span></p>
+                    </div>
+                </div>
+                <div class="row border border-dark rounded">
+                    <div class="col-sm-12 col-lg-4 mx-auto mx-lg-0 d-flex">
+                        <img src="images/novatek.png" class="object-fit-contain img-fluid" alt="novatek">
+                    </div>
+                    <div class="col-sm-12 col-lg-8  d-flex flex-column py-2">
+                        <h5>Новатэк</h5>
+                        <p>Крупнейший частный производитель природного газа в России. Занимается разведкой и разработкой недр, 
+                            расположенных в основном в Ямало-Ненецком автономном округе. 
+                            На компанию приходится 12% российской добычи газа. 
+                            На конец 2023 года доказанные запасы углеводородов «Новатэка» по стандартам SEC 
+                            (включая долю в запасах совместных предприятий) составили 17,6 млрд баррелей нефтяного эквивалента.</p>
+                        <button class="btn btn-outline-primary bg-primary text-white border border-dark align-self-start" type="submit">Подробнее »</button>
+                    </div>
+                </div>
+                <div class="row border border-dark rounded">
+                    <div class="col-sm-12 col-lg-4 mx-auto mx-lg-0 d-flex">
+                        <img src="images/tat.png" class="object-fit-contain img-fluid" alt="tatneft">
+                    </div>
+                    <div class="col-sm-12 col-lg-8  d-flex flex-column py-2">
+                        <h5>Татнефть</h5>
+                        <p>Одна из крупнейших российских нефтяных компаний, в составе которой развиваются нефтегазодобыча, 
+                            нефтепереработка, нефтегазохимия, сеть АЗС, композитный кластер, 
+                            электроэнергетика, разработка и производство оборудования для нефтегазовой отрасли и блок сервисных структур. 
+                            Кроме того, «Татнефть» является контролирующим акционером банка «Зенит». Правительство Татарстана владеет около 36% обыкновенных акций 
+                            «Татнефти» и «золотой акцией», которая дает право вето по ключевым вопросам управления компанией.</p>
+                        <button class="btn btn-outline-primary bg-primary text-white border border-dark align-self-end" type="submit">Подробнее »</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 mb-2 col-lg-4 d-flex flex-column flex-md-row flex-lg-column gap-2 ps-lg-2">
+                <div class="d-flex flex-column border border-dark rounded-4 text-center p-3 gap-2">
+                    <h5>
+                        Лукойл
+                    </h5>
+                    <p>Одна из крупнейших публичных вертикально интегрированных нефтегазовых компаний в мире, 
+                        на долю которой приходится около 2% мировой добычи нефти и около 1% доказанных запасов углеводородов. 
+                        Компания занимается разведкой и добычей в 14 странах: основные работы ведутся в России, Центральной Азии 
+                        и на Ближнем Востоке.</p>
+                    <div class="w-50 m-auto">
+                        <img src="images/lukoil.png" class="object-fit-cover img-fluid" alt="lukoil">
+                    </div>
+                    <button class="btn btn-outline-primary bg-primary text-white border border-dark align-self-end" type="submit">Подробнее »</button>
+                </div>
+                <div class="d-flex flex-column border border-dark rounded-4 text-center p-3 gap-2">
+                    <h5>
+                        Роснефть
+                    </h5>
+                    <p>Лидер нефтяной отрасли России и одна из крупнейших нефтяных компаний в мире. 
+                        Доля «Роснефти» в мировой нефтедобычи составляет около 6%. 
+                        Также «Роснефть» является крупнейшим переработчиком нефти в России — в компании работает 
+                        13 нефтеперерабатывающих заводов.</p>
+                    <div class="w-50 m-auto order-first">
+                        <img src="images/rosneft.png" class="object-fit-cover img-fluid" alt="rosneft">
+                    </div>
+                    <button class="btn btn-outline-primary bg-primary text-white border border-dark align-self-start" type="submit">Подробнее »</button>
+                </div>
+            </div>
+        </div>
+    </main>
 </body>
 </html>
